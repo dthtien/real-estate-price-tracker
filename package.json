@@ -58,7 +58,7 @@
   "homepage": "https://toplands.herokuapp.com",
   "optionalDependencies": {
     "@types/markerclustererplus": "2.1.33",
-    "ajv": "6.10.2",
+    "ajv": "6.14.0",
     "typescript": "3.5.3"
   },
   "devDependencies": {
